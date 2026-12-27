@@ -179,10 +179,10 @@ h1{font-size:clamp(46px,6.3vw,92px);line-height:.98;letter-spacing:-.035em}
 .menu nav a{position:relative}.menu nav a:hover{text-decoration:none}.menu nav a::after{content:"";position:absolute;inset:auto 0 6px;height:3px;background:var(--red);transform:scaleX(0);transform-origin:0 50%;transition:transform .3s var(--out)}.menu nav a:is(:hover,[aria-current])::after{transform:none}
 .menu .btn{min-height:44px;padding-inline:18px;background:var(--coral);color:var(--navy)}.menu .btn:hover{background:#ffcd6b}
 /* Hutu feature */
-.star{display:block;margin:36px calc(50% - 50vw) 0;padding:clamp(40px,6vw,80px) max(5vw,16px,calc((100vw - 1240px)/2));border:0;background:light-dark(#fff4dc,#1c2550)}.star+.proof{border-top:0;padding-top:clamp(48px,6vw,80px)}
-.star h3{font-size:clamp(30px,4.2vw,54px);letter-spacing:-.025em;max-width:18ch}.star>p{font-size:19px;margin-top:16px}
-.star .steps{margin:36px 0 clamp(36px,5vw,64px);gap:22px}.star .steps b{font-size:clamp(52px,8vw,112px);letter-spacing:-.045em}.star .steps span{font-size:clamp(17px,1.7vw,21px);font-weight:600}.star .steps i{height:clamp(20px,2.6vw,34px);min-width:8px;margin-top:4px}
-.star .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px clamp(28px,5vw,72px);align-items:start}.star .how{margin:0}.star .how>div{border-color:light-dark(#ead3a0,#3a4370)}
+.star{margin:36px calc(50% - 50vw) 0;padding:clamp(40px,6vw,80px) max(5vw,16px,calc((100vw - 1240px)/2));border:0;background:light-dark(#fff4dc,#1c2550)}.star+.proof{border-top:0;padding-top:clamp(48px,6vw,80px)}
+.star h3{font-size:clamp(30px,3.5vw,46px);letter-spacing:-.025em;max-width:18ch}
+.star .steps{margin:32px 0 0;gap:20px}.star .steps b{font-size:clamp(52px,6vw,80px);letter-spacing:-.045em}.star .steps span{font-size:clamp(17px,1.7vw,21px);font-weight:600}.star .steps i{height:clamp(20px,2.2vw,28px);min-width:8px;margin-top:4px}
+.star .how{margin:28px 0 0}.star .how>div{border-color:light-dark(#ead3a0,#3a4370)}
 /* photos mounted on plaid */
 .mount{position:relative;justify-self:end;width:min(100%,460px);padding:0 22px 22px 0}.mount::before{content:"";position:absolute;inset:22px 0 0 22px;background-color:#d9d6d8;background-image:var(--weft),var(--warp)}.mount img{position:relative;width:100%}
 .job{grid-template-columns:minmax(0,1fr) minmax(0,460px);padding-block:clamp(36px,4.5vw,60px)}.job h3{font-size:clamp(25px,2.7vw,34px)}
@@ -201,7 +201,7 @@ h1{font-size:clamp(46px,6.3vw,92px);line-height:.98;letter-spacing:-.035em}
 /* closing */
 .reach{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(32px,6vw,88px);align-items:start;padding-block:clamp(56px,8vw,112px)}.reach h2{font-size:clamp(38px,5.4vw,72px);letter-spacing:-.03em;line-height:1}.reach p{font-size:19px;margin:20px 0 28px}
 .reach .btn{background:#ffd36e;color:var(--navy);min-height:54px;padding-inline:26px;font-size:18px}.reach .btn:hover{background:#fff0b3}
-@media(max-width:820px){.star .split,.reach,.job{grid-template-columns:minmax(0,1fr)}.mount{justify-self:start}.menu .btn{display:none}.menu nav{flex:1}}
+@media(max-width:820px){.reach,.job{grid-template-columns:minmax(0,1fr)}.mount{justify-self:start}.menu .btn{display:none}.menu nav{flex:1}}
 
 /* motion: only when the visitor has not asked for less */
 .thread{position:absolute;inset:auto 0 -1px;height:3px;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
@@ -266,11 +266,11 @@ html:not(.show-gaps) #skills{padding-top:clamp(48px,7vw,96px)!important}
 <section class="band" id="cases">
  <h2>Recent campaigns, with the numbers</h2>
  <p class="lede">Real estate results from the Mshel Homes digital team I led, and a cleaning company I ran ads for. All from 2026 campaign records.</p>
- <article class="proof star" id="hutu"><h3>Hutu Exclusive: 618 leads and 7 properties sold</h3>
+ <article class="proof star" id="hutu"><div><h3>Hutu Exclusive: 618 leads and 7 properties sold</h3>
   <p>I ran this lead form campaign for the Abuja estate in July. Properties sold for between about ₦16 million and ₦56 million.</p>
-  <div class="steps"><div><b>618</b><i style="width:100%"></i><span>leads, at $0.58 each</span></div><div><b>107</b><i style="width:17.3%"></i><span>booked an inspection, about 1 in 6 leads</span></div><div><b>7</b><i style="width:1.2%"></i><span>properties sold</span></div></div>
-  <div class="split"><dl class="how"><div><dt>Audience</dt><dd>People in Abuja aged 30 to 65, interested in real estate or oil and gas, or who travel abroad often</dd></div><div><dt>The ad</dt><dd>On-site video of the construction, with engineers at work</dd></div><div><dt>The test</dt><dd>I tested the video against a carousel. The video did better, so I continued with it.</dd></div></dl>
-  <figure><button class="zoom"><img src="img/ads-hutu.png" width="965" height="388" alt="Ads Manager campaign list for the Hutu project, July 2026, with 618 form leads at $0.58 per lead" loading="lazy"></button><figcaption>Ads Manager, 1 to 30 July 2026. The lead campaign is the last row. Two message campaigns I ran on the same account started another 954 conversations.</figcaption></figure></div></article>
+  <div class="steps"><div><b>618</b><i style="width:100%"></i><span>leads, at $0.58 each</span></div><div><b>107</b><i style="width:17.3%"></i><span>booked an inspection, about 1 in 6 leads</span></div><div><b>7</b><i style="width:1.2%"></i><span>properties sold</span></div></div></div>
+  <div><figure><button class="zoom"><img src="img/ads-hutu.png" width="965" height="388" alt="Ads Manager campaign list for the Hutu project, July 2026, with 618 form leads at $0.58 per lead" loading="lazy"></button><figcaption>Ads Manager, 1 to 30 July 2026. The lead campaign is the last row. Two message campaigns I ran on the same account started another 954 conversations.</figcaption></figure>
+  <dl class="how"><div><dt>Audience</dt><dd>People in Abuja aged 30 to 65, interested in real estate or oil and gas, or who travel abroad often</dd></div><div><dt>The ad</dt><dd>On-site video of the construction, with engineers at work</dd></div><div><dt>The test</dt><dd>I tested the video against a carousel. The video did better, so I continued with it.</dd></div></dl></div></article>
  <article class="proof" id="mshel-ads"><div class="seen"><h3>Video ads I ran for Mshel Homes</h3><p>Some of the videos I used in Meta ads during my time there. Press play to watch.</p>
   <div class="top"><h4>Hutu Exclusive, Elite Villas and Novel Court</h4></div><div class="row ads6" tabindex="0" role="group" aria-label="Mshel Homes video ads" data-name="Mshel Homes ads">
    <figure><video controls playsinline preload="none" width="540" height="960" poster="img/mshel-ad-handover.jpg" src="img/mshel-ad-handover.mp4" aria-label="Video ad: a tour of Hutu Exclusive, from the gate to a finished home and the sports courts"></video><figcaption>Hutu Exclusive: a tour from the gate to the finished homes</figcaption></figure>
