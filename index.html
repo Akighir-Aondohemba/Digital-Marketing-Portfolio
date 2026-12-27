@@ -138,6 +138,63 @@ nav{flex-wrap:nowrap;overflow-x:auto;gap:0 20px;scrollbar-width:none}nav a{flex:
 .goog{margin-top:16px}.goog>div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.goog dt{font-weight:800;font-size:30px;color:var(--red);letter-spacing:-.02em}
 @media(max-width:820px){.proof{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.duo .bar i{font-size:16px}.goog>div{grid-template-columns:104px minmax(0,1fr)}.goog dt{font-size:26px}}
 
+/* look: the shirt's plaid ties the page together */
+:root{--warp:repeating-linear-gradient(90deg,#1b2547b0 0 5px,#0000 5px 26px,#bf2430b0 26px 30px,#0000 30px 34px,#bf2430b0 34px 38px,#0000 38px 64px,#fff9 64px 76px,#0000 76px 96px),repeating-linear-gradient(90deg,#1b254738 0 38px,#0000 38px 96px);
+--weft:repeating-linear-gradient(0deg,#1b2547b0 0 5px,#0000 5px 26px,#bf2430b0 26px 30px,#0000 30px 34px,#bf2430b0 34px 38px,#0000 38px 64px,#fff9 64px 76px,#0000 76px 96px),repeating-linear-gradient(0deg,#1b254738 0 38px,#0000 38px 96px);--out:cubic-bezier(.2,.75,.25,1)}
+html{scroll-padding-top:72px}
+h1{font-size:clamp(46px,6.3vw,92px);line-height:.98;letter-spacing:-.035em}
+.say p{margin-top:26px}
+.hero .plaid{position:relative;background-image:none;overflow:hidden}
+.hero .plaid::before,.hero .plaid::after{content:"";position:absolute;inset:0;background-image:var(--warp)}.hero .plaid::after{background-image:var(--weft)}
+.hero .plaid img{position:relative;z-index:1}
+.selvedge{height:38px}
+.btn,summary,.move button,#view button{transition:background-color .2s,color .2s,box-shadow .2s,transform .12s}
+.btn:active,summary:active,.move button:active,#view button:active{transform:scale(.97)}
+.btn:hover,.move button:hover{background:#2c3a6b}.btn+.btn:hover{background:var(--navy);color:#fff}
+/* sticky menu */
+.menu{position:fixed;inset:0 0 auto;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:6px max(5vw,16px,calc((100vw - 1240px)/2));background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line);transform:translateY(-102%);visibility:hidden;transition:transform .3s var(--out),visibility .3s}
+.menu.on{transform:none;visibility:visible}
+.menu nav a{position:relative}.menu nav a:hover{text-decoration:none}.menu nav a::after{content:"";position:absolute;inset:auto 0 6px;height:3px;background:var(--red);transform:scaleX(0);transform-origin:0 50%;transition:transform .3s var(--out)}.menu nav a:is(:hover,[aria-current])::after{transform:none}
+.menu .btn{min-height:44px;padding-inline:18px;background:var(--coral);color:var(--navy)}.menu .btn:hover{background:#f7b9b0}
+/* Hutu feature */
+.star{display:block;margin:36px calc(50% - 50vw) 0;padding:clamp(40px,6vw,80px) max(5vw,16px,calc((100vw - 1240px)/2));border:0;background:light-dark(#fde9e5,#1c2550)}.star+.proof{border-top:0;padding-top:clamp(48px,6vw,80px)}
+.star h3{font-size:clamp(30px,4.2vw,54px);letter-spacing:-.025em;max-width:18ch}.star>p{font-size:19px;margin-top:16px}
+.star .steps{margin:36px 0 clamp(36px,5vw,64px);gap:22px}.star .steps b{font-size:clamp(52px,8vw,112px);letter-spacing:-.045em}.star .steps span{font-size:clamp(17px,1.7vw,21px);font-weight:600}.star .steps i{height:clamp(20px,2.6vw,34px);min-width:8px;margin-top:4px}
+.star .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px clamp(28px,5vw,72px);align-items:start}.star .how{margin:0}.star .how>div{border-color:light-dark(#efc7c0,#3a4370)}
+/* photos mounted on plaid */
+.mount{position:relative;justify-self:end;width:min(100%,460px);padding:0 22px 22px 0}.mount::before{content:"";position:absolute;inset:22px 0 0 22px;background-color:#d9d6d8;background-image:var(--weft),var(--warp)}.mount img{position:relative;width:100%}
+.job{grid-template-columns:minmax(0,1fr) minmax(0,460px);padding-block:clamp(36px,4.5vw,60px)}.job h3{font-size:clamp(25px,2.7vw,34px)}
+@media(min-width:821px){.job.flip{grid-template-columns:minmax(0,460px) minmax(0,1fr)}.flip .mount{order:-1}}
+.names{font-size:clamp(26px,2.9vw,37px);line-height:1.3}.big,.steps b,.goog dt{font-variant-numeric:tabular-nums}
+.offers .btn{align-self:start;margin-top:26px;background:none;color:#fff;box-shadow:inset 0 0 0 2px var(--coral)}.offers .btn:hover{background:var(--coral);color:var(--navy)}.offer a:focus-visible{outline-color:var(--coral)}
+.offers h3{font-size:26px}
+.shot,.zoom{overflow:hidden}.shot img,.zoom img{transition:transform .5s var(--out)}
+@media(hover:hover){.shot:hover img,.zoom:hover img{transform:scale(1.03)}}
+.papers .zoom,.cv .zoom{border:0}
+/* closing */
+.reach{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(32px,6vw,88px);align-items:start;padding-block:clamp(56px,8vw,112px)}.reach h2{font-size:clamp(38px,5.4vw,72px);letter-spacing:-.03em;line-height:1}.reach p{font-size:19px;margin:20px 0 28px}
+.reach .btn{background:#ffe27a;color:var(--navy);min-height:54px;padding-inline:26px;font-size:18px}.reach .btn:hover{background:#fff0b3}
+@media(max-width:820px){.star .split,.reach,.job{grid-template-columns:minmax(0,1fr)}.mount{justify-self:start}.menu .btn{display:none}.menu nav{flex:1}}
+
+/* motion: only when the visitor has not asked for less */
+.thread{position:absolute;inset:auto 0 -1px;height:3px;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+@supports (animation-timeline:scroll()){.thread{animation:grow linear both;animation-timeline:scroll()}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
+@media(prefers-reduced-motion:no-preference){
+.hero .plaid::before{animation:down 1.1s var(--out) backwards}.hero .plaid::after{animation:across 1.1s .35s var(--out) backwards}
+@keyframes down{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+@keyframes across{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.bar.wait i,.steps .wait i{clip-path:inset(0 100% 0 0)}
+.bar.go i,.steps .go i{animation:across var(--t,1s) var(--d,0s) cubic-bezier(.3,.1,.3,1) backwards}
+.mount.wait img{clip-path:inset(0 0 100% 0)}.mount.go img{animation:down .9s var(--out) backwards}
+.mount.wait::before{clip-path:inset(0 100% 0 0)}.mount.go::before{animation:across .8s .35s var(--out) backwards}
+#view[open]{animation:appear .22s ease-out}#view img.next{animation:slide .28s var(--out)}
+details[open] .cv{animation:unroll .5s var(--out)}
+@keyframes appear{from{opacity:0}}@keyframes slide{from{opacity:0;transform:translateX(var(--from,24px))}}@keyframes unroll{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+}
+@media(prefers-reduced-motion:reduce){*,::before,::after{transition:none!important}}
+@media print{.menu,.chat{display:none}}
+
 /* Unfinished content stays hidden. Add class="show-gaps" to <html> to see it.
    When a section is complete, take its id out of the list below. */
 html:not(.show-gaps) :is(.draft,.todo,.count,.gap,#ads,#testimonials,dd:has(>.todo:only-child)){display:none}
@@ -164,13 +221,14 @@ html:not(.show-gaps) #skills{padding-top:clamp(48px,7vw,96px)!important}
   <div><div class="big">₦1.2 billion</div><p>Approximate reported property sales in 2025 associated with the digital advertising I contributed to.</p></div>
  </div>
 </section>
+<div class="plaid selvedge" aria-hidden="true"></div>
 <section class="band" id="cases">
  <h2>Recent campaigns, with the numbers</h2>
  <p class="lede">Results from the Mshel Homes digital team I led, from our 2026 campaign records.</p>
- <article class="proof" id="hutu"><div><h3>Hutu Exclusive: 618 leads and 7 properties sold</h3>
+ <article class="proof star" id="hutu"><h3>Hutu Exclusive: 618 leads and 7 properties sold</h3>
   <p>I ran this lead form campaign for the Abuja estate in July. Properties sold for between about ₦16 million and ₦56 million.</p>
-  <div class="steps"><div><b>618</b><i style="width:100%"></i><span>leads, at $0.58 each</span></div><div><b>107</b><i style="width:17.3%"></i><span>booked an inspection, about 1 in 6 leads</span></div><div><b>7</b><i style="width:1.2%"></i><span>properties sold</span></div></div></div>
-  <div><dl class="how"><div><dt>Audience</dt><dd>People in Abuja aged 30 to 65, interested in real estate or oil and gas, or who travel abroad often</dd></div><div><dt>The ad</dt><dd>On-site video of the construction, with engineers at work</dd></div><div><dt>The test</dt><dd>I tested the video against a carousel. The video did better, so I continued with it.</dd></div></dl>
+  <div class="steps"><div><b>618</b><i style="width:100%"></i><span>leads, at $0.58 each</span></div><div><b>107</b><i style="width:17.3%"></i><span>booked an inspection, about 1 in 6 leads</span></div><div><b>7</b><i style="width:1.2%"></i><span>properties sold</span></div></div>
+  <div class="split"><dl class="how"><div><dt>Audience</dt><dd>People in Abuja aged 30 to 65, interested in real estate or oil and gas, or who travel abroad often</dd></div><div><dt>The ad</dt><dd>On-site video of the construction, with engineers at work</dd></div><div><dt>The test</dt><dd>I tested the video against a carousel. The video did better, so I continued with it.</dd></div></dl>
   <figure><button class="zoom"><img src="img/ads-hutu.png" width="965" height="388" alt="Ads Manager campaign list for the Hutu project, July 2026, with 618 form leads at $0.58 per lead" loading="lazy"></button><figcaption>Ads Manager, 1 to 30 July 2026. The lead campaign is the last row. Two message campaigns I ran on the same account started another 954 conversations.</figcaption></figure></div></article>
  <article class="proof"><div><h3>Clicks got 44% cheaper in two months</h3>
   <p>In July our Abuja Meta ads were seen more than twice as often as in May, on 31% less ad spend.</p>
@@ -187,10 +245,10 @@ html:not(.show-gaps) #skills{padding-top:clamp(48px,7vw,96px)!important}
  <h2>Where I have done the work</h2>
  <article class="job"><div><h3>Team Lead and Digital Marketer</h3><p class="when">Mshel Homes Ltd, March 2025 to September 2026</p>
   <ul class="dots"><li>Managed Meta campaigns for property leads, from audience research to creative testing and budgets.</li><li>Worked with sales and marketing so online enquiries led to property inspections and sales opportunities.</li></ul></div>
-  <img src="img/mshel-4.jpg" width="1080" height="1440" alt="Joseph beside a slide titled Meta Media Buying at Mshel Homes" loading="lazy"></article>
- <article class="job"><div><h3>Team Lead, Digital Campaign Team</h3><p class="when">President Tinubu election campaign, current</p>
+  <div class="mount"><img src="img/mshel-4.jpg" width="1080" height="1440" alt="Joseph beside a slide titled Meta Media Buying at Mshel Homes" loading="lazy"></div></article>
+ <article class="job flip"><div><h3>Team Lead, Digital Campaign Team</h3><p class="when">President Tinubu election campaign, current</p>
   <ul class="dots"><li>Lead the Insight and Growth Team at PBAT Door To Door Movement and present campaign results.</li><li>Plan digital campaigns and coordinate paid advertising across platforms.</li><li>Work with rapid-response teams on audience engagement and voter mobilisation.</li><li>Improve reach, impressions and clicks through targeting, creative testing and budget analysis.</li></ul></div>
-  <img src="img/campaign.jpg" width="1080" height="1440" alt="Joseph shaking hands with a colleague after presenting campaign results. The screen is blurred." loading="lazy"></article>
+  <div class="mount"><img src="img/campaign.jpg" width="1080" height="1440" alt="Joseph shaking hands with a colleague after presenting campaign results. The screen is blurred." loading="lazy"></div></article>
  <article class="job"><div><h3>Freelance Media Buyer and Digital Consultant</h3><p class="when">June 2026 to present</p>
   <ul class="dots"><li>Run paid advertising for businesses in several industries, to win leads and customers.</li><li>Build targeting strategies, test creatives and manage budgets.</li><li>Advise on campaign planning and online growth.</li></ul></div>
   <ul class="names" aria-label="Clients"><li>Torah Homes</li><li>Oojoculture</li><li>Laundry Connect</li><li>Nutech Lab</li><li>Citicompass Development</li></ul></article>
@@ -198,9 +256,9 @@ html:not(.show-gaps) #skills{padding-top:clamp(48px,7vw,96px)!important}
 <section class="band offer" id="services">
  <h2>Ways to work with me</h2>
  <div class="offers">
-  <div><h3>Monthly ad management</h3><ul class="dots"><li>Audience research and targeting</li><li>Creative testing and retargeting</li><li>Budget management and tracking</li><li>Performance reporting</li></ul><div class="todo ">Starting price per month</div></div>
-  <div><h3>One-off campaign</h3><ul class="dots"><li>Campaign plan and objective</li><li>Ad copy and creative</li><li>Landing page or lead form</li><li>Setup, launch and optimisation</li></ul><div class="todo ">Starting price per campaign</div></div>
-  <div><h3>Team training</h3><ul class="dots"><li>In-person Meta media buying session</li><li>Choosing the right campaign objective</li><li>Examples suited to your business</li></ul><div class="todo ">Starting price per session</div></div>
+  <div><h3>Monthly ad management</h3><ul class="dots"><li>Audience research and targeting</li><li>Creative testing and retargeting</li><li>Budget management and tracking</li><li>Performance reporting</li></ul><div class="todo ">Starting price per month</div><a class="btn" href="https://wa.me/2348185975899?text=Hello%20Joseph%2C%20I%20would%20like%20to%20ask%20about%20monthly%20ad%20management.">Ask about monthly ads</a></div>
+  <div><h3>One-off campaign</h3><ul class="dots"><li>Campaign plan and objective</li><li>Ad copy and creative</li><li>Landing page or lead form</li><li>Setup, launch and optimisation</li></ul><div class="todo ">Starting price per campaign</div><a class="btn" href="https://wa.me/2348185975899?text=Hello%20Joseph%2C%20I%20would%20like%20to%20ask%20about%20a%20one-off%20ad%20campaign.">Ask about a campaign</a></div>
+  <div><h3>Team training</h3><ul class="dots"><li>In-person Meta media buying session</li><li>Choosing the right campaign objective</li><li>Examples suited to your business</li></ul><div class="todo ">Starting price per session</div><a class="btn" href="https://wa.me/2348185975899?text=Hello%20Joseph%2C%20I%20would%20like%20to%20ask%20about%20ads%20training%20for%20my%20team.">Ask about training</a></div>
  </div>
 </section>
 <section class="band train" id="training">
@@ -234,12 +292,12 @@ html:not(.show-gaps) #skills{padding-top:clamp(48px,7vw,96px)!important}
  <ul class="also"><li>Google Search Ads (PPC), Coursera, 2026</li><li>Storytelling and Influencing: Communicate with Impact, Coursera, 2024</li><li>B.Sc. Agricultural Economics, Joseph Sarwuan Tarka University, Makurdi, 2022</li></ul></div>
  <div class="papers" id="papers"></div>
  <div style="margin-top:24px"><div class="todo ">Certificate verification links from Coursera and Udemy</div></div>
- <details><summary>Read my full CV</summary><div class="cv"><img src="img/cv-1.png" alt="CV page 1: summary, skills and work experience" loading="lazy"><img src="img/cv-2.png" alt="CV page 2: further experience, education and certifications" loading="lazy"></div></details>
+ <details><summary>Read my full CV</summary><div class="cv"><button class="zoom"><img src="img/cv-1.png" alt="CV page 1: summary, skills and work experience" loading="lazy"></button><button class="zoom"><img src="img/cv-2.png" alt="CV page 2: further experience, education and certifications" loading="lazy"></button></div></details>
 </section>
 </main>
 <div class="plaid me"><img src="img/personal-1.jpg" width="1080" height="1080" alt="Joseph walking down an office corridor" loading="lazy"><img src="img/personal-2.jpg" width="1080" height="1440" alt="Joseph standing beside a swimming pool at night" loading="lazy"><img src="img/personal-3.jpg" width="1080" height="1080" alt="Joseph in sunglasses standing in a tiled courtyard" loading="lazy"><img src="img/personal-4.jpg" width="810" height="1080" alt="Joseph at the Mshel Homes office" loading="lazy"></div>
 <footer class="contact" id="contact">
- <div class="reach"><h2>Tell me about your campaign</h2><p>Contact me about managing your ads, consulting or training your team.</p>
+ <div class="reach"><div><h2>Tell me about your campaign</h2><p>Contact me about managing your ads, consulting or training your team.</p><a class="btn" href="https://wa.me/2348185975899">Message me on WhatsApp</a></div>
  <dl><div><dt>Phone</dt><dd><a href="tel:+2348185975899">0818 597 5899</a><a href="tel:+2348060378948">0806 037 8948</a></dd></div>
  <div><dt>WhatsApp</dt><dd><a href="https://wa.me/2348185975899">0818 597 5899</a></dd></div>
  <div><dt>Email</dt><dd><a href="mailto:akighiraondohemba@gmail.com">akighiraondohemba@gmail.com</a></dd></div>
@@ -251,16 +309,48 @@ html:not(.show-gaps) #skills{padding-top:clamp(48px,7vw,96px)!important}
 <script>{
 const names={solap:'Joseph teaching at Solap Signature',mshel:'Joseph teaching at Mshel Homes'},pics=[],view=document.getElementById('view'),big=view.querySelector('img');let at=0;
 const show=i=>{at=(i+pics.length)%pics.length;big.src=pics[at].src;big.alt=pics[at].alt};
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+/* a photo grows from its thumbnail into the viewer */
+const open=(q,b)=>{const t=b.querySelector('img'),go=()=>{show(q);view.showModal()};if(calm.matches||!document.startViewTransition)return go();
+ t.style.viewTransitionName='photo';document.startViewTransition(async()=>{t.style.viewTransitionName='';go();big.style.viewTransitionName='photo';await big.decode().catch(()=>{})}).finished.finally(()=>big.style.viewTransitionName='')};
+const step=d=>{show(at+d);big.classList.remove('next');big.style.setProperty('--from',d*24+'px');void big.offsetWidth;big.classList.add('next')};
+view.addEventListener('close',()=>big.classList.remove('next'));
 document.querySelectorAll('.gal').forEach(g=>{const k=g.dataset.k,n=+g.dataset.n,row=document.createElement('div');row.className='row';row.tabIndex=0;row.setAttribute('role','group');row.setAttribute('aria-label',names[k]+', photos');
  for(let i=1;i<=n;i++){const q=pics.length,o={src:`img/${k}-${i}.jpg`,alt:`${k==='mshel'&&i===10?'Staff listening to the training at Mshel Homes':names[k]}, photo ${i} of ${n}`};pics.push(o);
-  const b=document.createElement('button');b.className='shot';b.innerHTML=`<img src="${o.src}" width="1080" height="1440" alt="${o.alt}" loading="lazy">`;b.onclick=()=>{show(q);view.showModal()};row.append(b)}
+  const b=document.createElement('button');b.className='shot';b.innerHTML=`<img src="${o.src}" width="1080" height="1440" alt="${o.alt}" loading="lazy">`;b.onclick=()=>open(q,b);row.append(b)}
  const nav=document.createElement('div');nav.className='move';[['Previous',-1],['Next',1]].forEach(([t,d])=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-label',`${t} ${k==='solap'?'Solap Signature':'Mshel Homes'} photos`);b.onclick=()=>row.scrollBy({left:d*(row.firstChild.offsetWidth+16),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});nav.append(b)});
  g.querySelector('.top').append(nav);g.append(row);
  const fit=()=>nav.hidden=row.scrollWidth<=row.clientWidth+2;const ro=new ResizeObserver(fit);ro.observe(row)});
-document.querySelectorAll('.zoom').forEach(b=>{const i=b.firstElementChild,q=pics.push({src:i.getAttribute('src'),alt:i.alt})-1;b.onclick=()=>{show(q);view.showModal()}});
-document.getElementById('prev').onclick=()=>show(at-1);document.getElementById('next').onclick=()=>show(at+1);document.getElementById('shut').onclick=()=>view.close();
-view.onclick=e=>{if(e.target===view)view.close()};view.onkeydown=e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)};
 const c=[['c-ads','Advertising with Meta','Meta, Coursera, 2024'],['c-smm','Social Media Management','Meta, Coursera, 2024'],['c-measure','Measure and Optimize Social Media Marketing Campaigns','Meta, Coursera, 2024'],['c-fb','Easy Facebook Ads with AI ChatGPT','Udemy, 2025'],['c-web','The Complete 2024 Web Development Bootcamp','Udemy, 2024, 61.5 hours'],['c-js','Your 2nd JavaScript Course: Advanced Concepts and Algorithms','Udemy, 2023, 10 hours']];
-document.getElementById('papers').innerHTML=c.map(([f,t,s])=>`<figure><img src="img/${f}.jpg" alt="Certificate: ${t}" loading="lazy"><figcaption><strong>${t}</strong><br>${s}</figcaption></figure>`).join('');
+document.getElementById('papers').innerHTML=c.map(([f,t,s])=>`<figure><button class="zoom"><img src="img/${f}.jpg" alt="Certificate: ${t}" loading="lazy"></button><figcaption><strong>${t}</strong><br>${s}</figcaption></figure>`).join('');
+document.querySelectorAll('.zoom').forEach(b=>{const i=b.firstElementChild,q=pics.push({src:i.getAttribute('src'),alt:i.alt})-1;b.onclick=()=>open(q,b)});
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);document.getElementById('shut').onclick=()=>view.close();
+view.onclick=e=>{if(e.target===view)view.close()};view.onkeydown=e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+
+/* sticky menu, shown once the opening section has gone */
+const first=document.querySelector('.hero nav'),menu=document.createElement('div'),links=first.cloneNode(true);menu.className='menu';links.setAttribute('aria-label','Sections, sticky menu');
+menu.append(links,Object.assign(document.createElement('a'),{className:'btn',href:'https://wa.me/2348185975899',textContent:'Message me on WhatsApp'}),Object.assign(document.createElement('span'),{className:'thread'}));document.querySelector('.hero').after(menu);
+const hero=document.querySelector('.hero'),small=matchMedia('(max-width:820px)'),tabs=[...links.children].map(a=>[a,document.querySelector(a.getAttribute('href'))]);let last=scrollY,now;
+const track=()=>{const y=scrollY,past=y>hero.offsetHeight-80;if(!past)menu.classList.remove('on');else if(!small.matches||y<last-4)menu.classList.add('on');else if(y>last+4)menu.classList.remove('on');last=y;
+ let cur;for(const[a,t]of tabs)if(t.getBoundingClientRect().top<innerHeight*.4)cur=a;if(innerHeight+y>=document.documentElement.scrollHeight-4)cur=tabs.at(-1)[0];
+ if(cur!==now){now?.removeAttribute('aria-current');cur?.setAttribute('aria-current','true');now=cur;if(cur&&small.matches)links.scrollTo({left:cur.offsetLeft-links.offsetLeft-40})}};
+addEventListener('scroll',track,{passive:true});track();
+/* charts and photos play once as they come into view; without JavaScript they simply show */
+if(!calm.matches&&'IntersectionObserver'in window){
+ const count=e=>{const n=e.firstChild,full=n.data,m=full.match(/[\d,.]*\d/),end=+m[0].replace(/,/g,''),dp=(m[0].split('.')[1]||'').length,put=v=>n.data=full.replace(m[0],v.toLocaleString('en-GB',{minimumFractionDigits:dp,maximumFractionDigits:dp}));
+  const lock=()=>{n.data=full;e.style.minWidth='';e.style.minWidth=Math.ceil(e.getBoundingClientRect().width)+'px';put(0)};
+  return{wait:lock,go:(delay)=>{lock();const t0=performance.now()+delay;const f=t=>{const p=Math.min(1,Math.max(0,(t-t0)/1100));if(p<1){put(end*(1-(1-p)**3));requestAnimationFrame(f)}else{n.data=full;e.style.minWidth=''}};requestAnimationFrame(f)}}};
+ const jobs=new Map(),add=(e,wait,go)=>jobs.set(e,{wait,go,set:0});
+ const near=new IntersectionObserver(es=>es.forEach(x=>{const j=jobs.get(x.target);if(x.isIntersecting&&!j.set){j.set=1;j.wait();near.unobserve(x.target)}}),{rootMargin:'0px 0px 15% 0px'});
+ const seen=new IntersectionObserver(es=>es.forEach(x=>{const j=jobs.get(x.target);if(x.isIntersecting){if(!j.set){j.set=1;j.wait();near.unobserve(x.target)}seen.unobserve(x.target);requestAnimationFrame(()=>j.go())}}),{rootMargin:'0px 0px -12% 0px'});
+ const flip=e=>[()=>e.classList.add('wait'),()=>e.classList.replace('wait','go')];
+ /* bars grow at one speed, so the longer one visibly keeps going */
+ document.querySelectorAll('.bar').forEach(e=>{e.style.setProperty('--t',Math.max(.25,parseFloat(e.querySelector('i').style.width)/100*1.5)+'s');add(e,...flip(e))});
+ document.querySelectorAll('.mount').forEach(e=>add(e,...flip(e)));
+ document.querySelectorAll('.big,.goog dt').forEach(e=>{const c=count(e);add(e,c.wait,()=>c.go(0))});
+ document.querySelectorAll('.steps').forEach(e=>{const rows=[...e.children].map((d,i)=>{d.style.setProperty('--t',Math.max(.3,parseFloat(d.querySelector('i').style.width)/100*1.2)+'s');d.style.setProperty('--d',i*.45+'s');return[flip(d),count(d.querySelector('b'))]});
+  add(e,()=>rows.forEach(([f,c])=>{f[0]();c.wait()}),()=>rows.forEach(([f,c],i)=>{f[1]();c.go(i*450)}))});
+ jobs.forEach((_,e)=>{near.observe(e);seen.observe(e)});
+}
 }</script>
 </body></html>
