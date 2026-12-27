@@ -5,7 +5,7 @@
 <meta property="og:title" content="Akighir Joseph Aondohemba, media buyer in Abuja">
 <meta property="og:description" content="Campaign results, services, training and certificates.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://akighir-aondohemba.github.io/Digital-Marketing-Portfolio/img/teaching.jpg">
+<meta property="og:image" content="https://akighir-aondohemba.github.io/Digital-Marketing-Portfolio/img/solap-2.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#12193a);--ink:light-dark(#1b2547,#f6eeee);--soft:light-dark(#4b5474,#c3c7dc);--line:light-dark(#d9dbe5,#3a4370);--red:light-dark(#bf2430,#ff9a8f);--coral:#f0a095;--navy:#1b2547}
@@ -69,7 +69,7 @@ figcaption{margin-top:12px}figcaption b{display:block;font-size:20px}
 .skills .web{grid-column:1/-1;border-top:1px solid var(--line);padding-top:32px}.web dd{max-width:75ch}.web dd+dd{margin-top:10px}
 
 .certs{display:grid;grid-template-columns:repeat(2,minmax(0,220px)) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;margin:36px 0}
-.papers{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.papers{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:20px}
 .papers img{width:100%;aspect-ratio:324/251;object-fit:contain;background:#eef0f5;border:1px solid var(--line)}
 .papers figcaption{font-size:15px;line-height:1.4;margin-top:8px}
 .also li{padding:10px 0;border-top:1px solid var(--line)}
@@ -106,6 +106,26 @@ details{margin-top:28px}summary{display:inline-flex;align-items:center;min-heigh
 @media(max-width:820px){.case,.offers,.said,.cv{grid-template-columns:minmax(0,1fr)}.said .todo{min-height:0}}
 @media(max-width:560px){.ads{grid-template-columns:repeat(2,minmax(0,1fr))}.count{grid-template-columns:minmax(0,1fr)}.ads .todo{padding:10px;font-size:15px}.case dl>div{grid-template-columns:minmax(0,1fr)}}
 
+/* full, uncropped photos */
+.hero .plaid{display:grid;place-items:center}
+.hero img{width:min(100%,500px);height:auto;min-height:0;max-height:none}
+.job{padding-block:32px}.job img{width:min(100%,440px);height:auto;aspect-ratio:auto;justify-self:end}
+.gal{margin-top:36px}.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px}.top p{grid-column:1}.move{grid-area:1/2/3/3;display:flex;gap:10px;align-items:end}.move[hidden]{display:none}
+.move button,#view button{min-height:44px;padding:0 18px;border:0;border-radius:6px;background:var(--navy);color:#fff;font:600 16px "Hanken Grotesk",system-ui,sans-serif;cursor:pointer}
+.row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:16px;padding-bottom:12px}.row:focus-visible,.shot:focus-visible{outline:3px solid var(--navy);outline-offset:-3px}
+.shot{flex:none;width:clamp(230px,23.6vw,298px);padding:0;border:0;background:none;cursor:zoom-in;scroll-snap-align:start}.shot img{width:100%;height:auto}
+.me{display:grid;grid-template-columns:minmax(0,480px) minmax(0,360px);justify-content:center;gap:clamp(12px,2.4vw,32px);padding:clamp(20px,4vw,56px) max(5vw,16px)}.me img{width:100%;height:auto}
+.contact{display:block}.reach{padding-inline:max(5vw,16px,calc((100vw - 1240px)/2))}
+#view{width:100%;height:100%;max-width:none;max-height:none;border:0;padding:16px;background:#0d1330f2}#view[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:12px;justify-items:center}#view img{max-height:100%;height:100%;object-fit:contain}#view div{display:flex;gap:10px}#view button{background:var(--coral);color:var(--navy)}
+.chat{display:none}
+@media(max-width:820px){.job img{justify-self:start}.hero img{width:min(100%,440px)}}
+@media(max-width:560px){
+nav{flex-wrap:nowrap;overflow-x:auto;gap:0 20px;scrollbar-width:none}nav a{flex:none}
+.papers{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px}.papers figure{flex:none;width:240px;scroll-snap-align:start}
+.top{grid-template-columns:minmax(0,1fr)}.move{grid-area:auto}.skills{gap:20px}.shot{width:72vw}
+.chat{position:fixed;inset:auto 0 0;z-index:5;display:flex;justify-content:center;align-items:center;min-height:52px;background:#ffe27a;color:var(--navy);font-weight:600;text-decoration:none}body{padding-bottom:52px;background:var(--bg)}
+}
+
 /* Unfinished content stays hidden. Add class="show-gaps" to <html> to see it.
    When a section is complete, take its id out of the list below. */
 html:not(.show-gaps) :is(.draft,.todo,.count,#cases,#ads,#testimonials,nav a[href="#cases"],dd:has(>.todo:only-child)){display:none}
@@ -119,7 +139,7 @@ html:not(.show-gaps) :is(#work,#skills){padding-top:clamp(48px,7vw,96px)!importa
   <p>Digital campaign strategist and media buyer in Abuja. I have over four years’ experience running paid advertising and lead generation across more than 70 ad accounts on Meta, Google, TikTok and X.</p>
   <div class="acts"><a class="btn" href="https://wa.me/2348185975899">Message me on WhatsApp</a><a class="btn" href="#results">See results</a></div></div>
  </div>
- <div class="plaid"><img src="img/teaching.jpg" alt="Joseph explaining campaign objectives to a class, with the slide on a screen behind"></div>
+ <div class="plaid"><img src="img/solap-2.jpg" width="1080" height="1440" alt="Joseph explaining campaign objectives to a class, with the slide on a screen behind"></div>
 </header>
 <main>
 <section class="band results" id="results">
@@ -142,10 +162,10 @@ html:not(.show-gaps) :is(#work,#skills){padding-top:clamp(48px,7vw,96px)!importa
  <h2>Where I have done the work</h2>
  <article class="job"><div><h3>Team Lead and Digital Marketer</h3><p class="when">Mshel Homes Ltd, March 2025 to September 2026</p>
   <ul class="dots"><li>Managed Meta campaigns for property leads, from audience research to creative testing and budgets.</li><li>Worked with sales and marketing so online enquiries led to property inspections and sales opportunities.</li></ul></div>
-  <img src="img/mshel-title.jpg" alt="Joseph beside a slide titled Meta Media Buying at Mshel Homes" loading="lazy"></article>
+  <img src="img/mshel-4.jpg" width="1080" height="1440" alt="Joseph beside a slide titled Meta Media Buying at Mshel Homes" loading="lazy"></article>
  <article class="job"><div><h3>Team Lead, Digital Campaign Team</h3><p class="when">President Tinubu election campaign, current</p>
   <ul class="dots"><li>Lead the Insight and Growth Team at PBAT Door To Door Movement and present campaign results.</li><li>Plan digital campaigns and coordinate paid advertising across platforms.</li><li>Work with rapid-response teams on audience engagement and voter mobilisation.</li><li>Improve reach, impressions and clicks through targeting, creative testing and budget analysis.</li></ul></div>
-  <img src="img/pbat.jpg" alt="Joseph shaking hands with a colleague after presenting campaign results. The screen is blurred." loading="lazy"></article>
+  <img src="img/campaign.jpg" width="1080" height="1440" alt="Joseph shaking hands with a colleague after presenting campaign results. The screen is blurred." loading="lazy"></article>
  <article class="job"><div><h3>Freelance Media Buyer and Digital Consultant</h3><p class="when">June 2026 to present</p>
   <ul class="dots"><li>Run paid advertising for businesses in several industries, to win leads and customers.</li><li>Build targeting strategies, test creatives and manage budgets.</li><li>Advise on campaign planning and online growth.</li></ul></div>
   <ul class="names" aria-label="Clients"><li>Torah Homes</li><li>Oojoculture</li><li>Laundry Connect</li><li>Nutech Lab</li><li>Citicompass Development</li></ul></article>
@@ -161,8 +181,8 @@ html:not(.show-gaps) :is(#work,#skills){padding-top:clamp(48px,7vw,96px)!importa
 <section class="band train" id="training">
  <h2>I also teach teams to run their own ads</h2>
  <p class="lede">My in-person Meta media buying sessions explain how to choose the right campaign objective: awareness, traffic, engagement, leads, app downloads or sales.</p>
- <div class="pics"><figure><img src="img/solap.jpg" alt="Joseph teaching campaign objectives in the Solap Signature boardroom" loading="lazy"><figcaption><b>Solap Signature</b>Digital marketing training for a real estate company</figcaption></figure>
- <figure><img src="img/mshel.jpg" alt="Joseph teaching a seated group at Mshel Homes" loading="lazy"><figcaption><b>Mshel Homes Ltd</b>Meta media buying training for the team</figcaption></figure></div>
+ <div class="gal" data-k="solap" data-n="4"><div class="top"><h3>Solap Signature</h3><p>Digital marketing training for a real estate company</p></div></div>
+ <div class="gal" data-k="mshel" data-n="10"><div class="top"><h3>Mshel Homes Ltd</h3><p>Meta media buying training for the team</p></div></div>
  <div class="count"><div class="todo "><b>Sessions taught</b>Total number to add</div><div class="todo "><b>People trained</b>Total number to add</div></div>
 </section>
 <section class="band" id="ads">
@@ -186,14 +206,14 @@ html:not(.show-gaps) :is(#work,#skills){padding-top:clamp(48px,7vw,96px)!importa
 <section class="band" id="certificates" style="padding-top:0">
  <h2>Certificates</h2>
  <div class="certs"><img src="img/b-assoc.png" alt="Badge: Meta Certified Digital Marketing Associate"><img src="img/b-smm.png" alt="Badge: Meta and Coursera certificate in Social Media Marketing">
- <ul class="also"><li>Google Search Ads (PPC), Coursera, 2026</li><li>Storytelling and Influencing: Communicate with Impact, Coursera, 2024</li><li>JavaScript: Advanced Concepts and Algorithms, Udemy, 2023</li><li>B.Sc. Agricultural Economics, Joseph Sarwuan Tarka University, Makurdi, 2022</li></ul></div>
+ <ul class="also"><li>Google Search Ads (PPC), Coursera, 2026</li><li>Storytelling and Influencing: Communicate with Impact, Coursera, 2024</li><li>B.Sc. Agricultural Economics, Joseph Sarwuan Tarka University, Makurdi, 2022</li></ul></div>
  <div class="papers" id="papers"></div>
  <div style="margin-top:24px"><div class="todo ">Certificate verification links from Coursera and Udemy</div></div>
  <details><summary>Read my full CV</summary><div class="cv"><img src="img/cv-1.png" alt="CV page 1: summary, skills and work experience" loading="lazy"><img src="img/cv-2.png" alt="CV page 2: further experience, education and certifications" loading="lazy"></div></details>
 </section>
 </main>
+<div class="plaid me"><img src="img/personal-1.jpg" width="1080" height="1080" alt="Joseph walking down an office corridor" loading="lazy"><img src="img/personal-2.jpg" width="1080" height="1440" alt="Joseph standing beside a swimming pool at night" loading="lazy"></div>
 <footer class="contact" id="contact">
- <div class="plaid"><img src="img/portrait.jpg" alt="Joseph walking down an office corridor" loading="lazy"></div>
  <div class="reach"><h2>Tell me about your campaign</h2><p>Contact me about managing your ads, consulting or training your team.</p>
  <dl><div><dt>Phone</dt><dd><a href="tel:+2348185975899">0818 597 5899</a><a href="tel:+2348060378948">0806 037 8948</a></dd></div>
  <div><dt>WhatsApp</dt><dd><a href="https://wa.me/2348185975899">0818 597 5899</a></dd></div>
@@ -201,8 +221,20 @@ html:not(.show-gaps) :is(#work,#skills){padding-top:clamp(48px,7vw,96px)!importa
  <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/aondohemba-akighir">aondohemba-akighir</a></dd></div>
  <div><dt>GitHub</dt><dd><a href="https://github.com/Akighir-Aondohemba">Akighir-Aondohemba</a></dd></div></dl></div>
 </footer>
+<a class="chat" href="https://wa.me/2348185975899">Message me on WhatsApp</a>
+<dialog id="view" aria-label="Full photo"><img alt=""><div><button id="prev">Previous</button><button id="next">Next</button><button id="shut">Close</button></div></dialog>
 <script>{
-const c=[['c-ads','Advertising with Meta','Meta, Coursera, 2024'],['c-smm','Social Media Management','Meta, Coursera, 2024'],['c-measure','Measure and Optimize Social Media Marketing Campaigns','Meta, Coursera, 2024'],['c-fb','Easy Facebook Ads with AI ChatGPT','Udemy, 2025'],['c-web','The Complete 2024 Web Development Bootcamp','Udemy, 2024, 61.5 hours']];
+const names={solap:'Joseph teaching at Solap Signature',mshel:'Joseph teaching at Mshel Homes'},pics=[],view=document.getElementById('view'),big=view.querySelector('img');let at=0;
+const show=i=>{at=(i+pics.length)%pics.length;big.src=pics[at].src;big.alt=pics[at].alt};
+document.querySelectorAll('.gal').forEach(g=>{const k=g.dataset.k,n=+g.dataset.n,row=document.createElement('div');row.className='row';row.tabIndex=0;row.setAttribute('role','group');row.setAttribute('aria-label',names[k]+', photos');
+ for(let i=1;i<=n;i++){const q=pics.length,o={src:`img/${k}-${i}.jpg`,alt:`${k==='mshel'&&i===10?'Staff listening to the training at Mshel Homes':names[k]}, photo ${i} of ${n}`};pics.push(o);
+  const b=document.createElement('button');b.className='shot';b.innerHTML=`<img src="${o.src}" width="1080" height="1440" alt="${o.alt}" loading="lazy">`;b.onclick=()=>{show(q);view.showModal()};row.append(b)}
+ const nav=document.createElement('div');nav.className='move';[['Previous',-1],['Next',1]].forEach(([t,d])=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-label',`${t} ${k==='solap'?'Solap Signature':'Mshel Homes'} photos`);b.onclick=()=>row.scrollBy({left:d*(row.firstChild.offsetWidth+16),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});nav.append(b)});
+ g.querySelector('.top').append(nav);g.append(row);
+ const fit=()=>nav.hidden=row.scrollWidth<=row.clientWidth+2;const ro=new ResizeObserver(fit);ro.observe(row)});
+document.getElementById('prev').onclick=()=>show(at-1);document.getElementById('next').onclick=()=>show(at+1);document.getElementById('shut').onclick=()=>view.close();
+view.onclick=e=>{if(e.target===view)view.close()};view.onkeydown=e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)};
+const c=[['c-ads','Advertising with Meta','Meta, Coursera, 2024'],['c-smm','Social Media Management','Meta, Coursera, 2024'],['c-measure','Measure and Optimize Social Media Marketing Campaigns','Meta, Coursera, 2024'],['c-fb','Easy Facebook Ads with AI ChatGPT','Udemy, 2025'],['c-web','The Complete 2024 Web Development Bootcamp','Udemy, 2024, 61.5 hours'],['c-js','Your 2nd JavaScript Course: Advanced Concepts and Algorithms','Udemy, 2023, 10 hours']];
 document.getElementById('papers').innerHTML=c.map(([f,t,s])=>`<figure><img src="img/${f}.jpg" alt="Certificate: ${t}" loading="lazy"><figcaption><strong>${t}</strong><br>${s}</figcaption></figure>`).join('');
 }</script>
 </body></html>
